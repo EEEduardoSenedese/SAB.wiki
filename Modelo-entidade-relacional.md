@@ -1,0 +1,1 @@
+![Modelo de entidade relacional](https://github.com/EEEduardoSenedese/SAB/blob/master/doc/ER.jpeg)
